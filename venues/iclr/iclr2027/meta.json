@@ -317,14 +317,14 @@
         "mifD4BYlX5"
       ]
     },
-    "iclr2027.11282026.jsonl": {
+    "iclr2027.11282026.jsonl.zst": {
       "papers": 42789,
       "scored_papers": 40800,
       "ratings": 126418,
-      "sha256": "b17755d4a72756e142801b9ef8ed8b09c4d4f8aa67a8b0e62e9973df5d79c0a7",
-      "archive": "iclr2027.11282026.jsonl",
-      "started_at": "2026-11-28T10:17:41.663340-08:00",
-      "completed_at": "2026-11-28T10:30:45.751995-08:00",
+      "sha256": "e2f556b13db0def2c1714248127d3f3c7cb736478e99d283db688464df41f24a",
+      "archive": "iclr2027.11282026.jsonl.zst",
+      "started_at": "2026-11-28T16:00:01.314876-08:00",
+      "completed_at": "2026-11-28T16:14:44.388337-08:00",
       "timezone": "America/Los_Angeles",
       "conf": "iclr",
       "year": 2027,
