@@ -1,12 +1,12 @@
 {
   "version": 1,
   "snapshots": {
-    "iclr2027.11062026.jsonl": {
+    "iclr2027.11062026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40642,
       "ratings": 125671,
       "sha256": "15fdf252da1c8885304b90ee2f1894728ae4015106595428474bbdbcb0ed2ba2",
-      "archive": "iclr2027.11062026.jsonl",
+      "archive": "iclr2027.11062026.jsonl.zst",
       "started_at": "2026-11-06T16:00:01.433849-08:00",
       "completed_at": "2026-11-06T16:15:19.446695-08:00",
       "timezone": "America/Los_Angeles",
@@ -14,12 +14,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11072026.jsonl": {
+    "iclr2027.11072026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40642,
       "ratings": 125751,
       "sha256": "afc8b0dbc6a696ac158d18be4e074992dcb6fd3dcf72579e8f3ada667bc34da5",
-      "archive": "iclr2027.11072026.jsonl",
+      "archive": "iclr2027.11072026.jsonl.zst",
       "started_at": "2026-11-07T16:00:01.323613-08:00",
       "completed_at": "2026-11-07T16:28:11.921033-08:00",
       "timezone": "America/Los_Angeles",
@@ -27,12 +27,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11082026.jsonl": {
+    "iclr2027.11082026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126267,
       "sha256": "6832f7d5a83a25dffc532fec9fae0ad5d60a459a6354c547cb0a2eae2c061682",
-      "archive": "iclr2027.11082026.jsonl",
+      "archive": "iclr2027.11082026.jsonl.zst",
       "started_at": "2026-11-08T16:00:01.103815-08:00",
       "completed_at": "2026-11-08T16:09:01.455998-08:00",
       "timezone": "America/Los_Angeles",
@@ -40,12 +40,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11092026.jsonl": {
+    "iclr2027.11092026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126298,
       "sha256": "c7a77937e08a53b27e2651baeff7d77d291b664e4e70db158e69b7febf0fd4c3",
-      "archive": "iclr2027.11092026.jsonl",
+      "archive": "iclr2027.11092026.jsonl.zst",
       "started_at": "2026-11-09T16:00:01.800939-08:00",
       "completed_at": "2026-11-09T16:08:31.074633-08:00",
       "timezone": "America/Los_Angeles",
@@ -53,12 +53,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11102026.jsonl": {
+    "iclr2027.11102026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126323,
       "sha256": "d6273bb4923a55616df4e9350a0d2b10eb0b93bde80a5593e44dab9c90b88d71",
-      "archive": "iclr2027.11102026.jsonl",
+      "archive": "iclr2027.11102026.jsonl.zst",
       "started_at": "2026-11-10T16:00:01.918294-08:00",
       "completed_at": "2026-11-10T16:12:51.453457-08:00",
       "timezone": "America/Los_Angeles",
@@ -66,12 +66,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11112026.jsonl": {
+    "iclr2027.11112026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126344,
       "sha256": "a9232f784b2e43a979f9de58d32bb653fe25c771834ae53f7f0d02701d35a8b4",
-      "archive": "iclr2027.11112026.jsonl",
+      "archive": "iclr2027.11112026.jsonl.zst",
       "started_at": "2026-11-11T16:00:01.699304-08:00",
       "completed_at": "2026-11-11T16:08:12.184536-08:00",
       "timezone": "America/Los_Angeles",
@@ -79,12 +79,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11122026.jsonl": {
+    "iclr2027.11122026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126369,
       "sha256": "51ea87b4d6279ffb9dcdd213a6afc887fe92a785880cb118c6331c0b4bd762df",
-      "archive": "iclr2027.11122026.jsonl",
+      "archive": "iclr2027.11122026.jsonl.zst",
       "started_at": "2026-11-12T11:08:01.497305-08:00",
       "completed_at": "2026-11-12T11:16:19.587097-08:00",
       "timezone": "America/Los_Angeles",
@@ -92,12 +92,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11132026.jsonl": {
+    "iclr2027.11132026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126385,
       "sha256": "181fd61d1541280db1fecf4f723fbd4c5f6b4d10093cd6ccd674aed42553704c",
-      "archive": "iclr2027.11132026.jsonl",
+      "archive": "iclr2027.11132026.jsonl.zst",
       "started_at": "2026-11-13T16:00:01.563476-08:00",
       "completed_at": "2026-11-13T16:13:30.826001-08:00",
       "timezone": "America/Los_Angeles",
@@ -105,12 +105,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11142026.jsonl": {
+    "iclr2027.11142026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126389,
       "sha256": "642e4adb5f61d64ba950a41b95a72f1e7bec48344022ab3c012f850c3b53fcd4",
-      "archive": "iclr2027.11142026.jsonl",
+      "archive": "iclr2027.11142026.jsonl.zst",
       "started_at": "2026-11-14T16:00:01.245244-08:00",
       "completed_at": "2026-11-14T16:11:41.567467-08:00",
       "timezone": "America/Los_Angeles",
@@ -118,12 +118,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11152026.jsonl": {
+    "iclr2027.11152026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126393,
       "sha256": "7016aee6fa80d1cb979fecd274f2be8142fa16ef31051a57cc00cd720193081a",
-      "archive": "iclr2027.11152026.jsonl",
+      "archive": "iclr2027.11152026.jsonl.zst",
       "started_at": "2026-11-15T16:00:01.372956-08:00",
       "completed_at": "2026-11-15T16:09:32.733276-08:00",
       "timezone": "America/Los_Angeles",
@@ -131,12 +131,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11162026.jsonl": {
+    "iclr2027.11162026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126402,
       "sha256": "9ebdaf2bba8fa31159dc4e1a3d234442e89673f695db4b0f8d900af1bf39e863",
-      "archive": "iclr2027.11162026.jsonl",
+      "archive": "iclr2027.11162026.jsonl.zst",
       "started_at": "2026-11-16T16:00:01.450432-08:00",
       "completed_at": "2026-11-16T16:11:36.266731-08:00",
       "timezone": "America/Los_Angeles",
@@ -144,12 +144,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11172026.jsonl": {
+    "iclr2027.11172026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126409,
       "sha256": "91a27d7cad1d3aa54e1a38a57d0193d4e7bc901be6db9c5d1d6352901eec051c",
-      "archive": "iclr2027.11172026.jsonl",
+      "archive": "iclr2027.11172026.jsonl.zst",
       "started_at": "2026-11-17T16:00:01.076804-08:00",
       "completed_at": "2026-11-17T16:11:24.833881-08:00",
       "timezone": "America/Los_Angeles",
@@ -157,12 +157,12 @@
       "year": 2027,
       "release_started_at": "2026-11-06T06:00:01.748241-08:00"
     },
-    "iclr2027.11182026.jsonl": {
+    "iclr2027.11182026.jsonl.zst": {
       "papers": 42790,
       "scored_papers": 40801,
       "ratings": 126412,
       "sha256": "32cfe780cd800f31688b4738801dd7d7b6c6761c25cdeab42c91c2e8f4ae098b",
-      "archive": "iclr2027.11182026.jsonl",
+      "archive": "iclr2027.11182026.jsonl.zst",
       "started_at": "2026-11-18T08:00:01.891800-08:00",
       "completed_at": "2026-11-18T08:08:56.453129-08:00",
       "timezone": "America/Los_Angeles",
