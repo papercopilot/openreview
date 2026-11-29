@@ -332,6 +332,22 @@
       "missing_paper_ids": [
         "mifD4BYlX5"
       ]
+    },
+    "iclr2027.11292026.jsonl.zst": {
+      "papers": 42789,
+      "scored_papers": 40800,
+      "ratings": 126418,
+      "sha256": "16d51317b604586ab290a437dd81df10ea92308043dce4495dc1524a6c342cc2",
+      "archive": "iclr2027.11292026.jsonl.zst",
+      "started_at": "2026-11-29T00:00:01.616531-08:00",
+      "completed_at": "2026-11-29T00:12:32.011305-08:00",
+      "timezone": "America/Los_Angeles",
+      "conf": "iclr",
+      "year": 2027,
+      "release_started_at": "2026-11-06T06:00:01.748241-08:00",
+      "missing_paper_ids": [
+        "mifD4BYlX5"
+      ]
     }
   }
 }
