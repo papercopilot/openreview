@@ -423,6 +423,49 @@
         "uqAdnlwjhy",
         "zii7zVHZA5"
       ]
+    },
+    "iclr2027.12032026.jsonl.zst": {
+      "papers": 42762,
+      "scored_papers": 40777,
+      "ratings": 126400,
+      "sha256": "a7ea081dd59b29342a66ed95764c4225e4f44c891c5220e7327f875467f1a429",
+      "archive": "iclr2027.12032026.jsonl.zst",
+      "started_at": "2026-12-03T00:00:01.609298-08:00",
+      "completed_at": "2026-12-03T00:09:53.214232-08:00",
+      "timezone": "America/Los_Angeles",
+      "conf": "iclr",
+      "year": 2027,
+      "release_started_at": "2026-11-06T06:00:01.748241-08:00",
+      "missing_paper_ids": [
+        "0g0lOXBayZ",
+        "40tvRkfj17",
+        "6cVOrqYuGm",
+        "CBJmhsvFBm",
+        "DcvklOsaEP",
+        "FiWCOlkdWA",
+        "HyzKV4a9fT",
+        "IrA9IrCRaT",
+        "J3lCeJ38X6",
+        "LRaM562VQ9",
+        "M7wJaHKDYz",
+        "OJOd3RDdmM",
+        "OL06nnqKc6",
+        "OkO98KQ1Pr",
+        "Rj3MMREfmh",
+        "V7YzPDCG5p",
+        "VNfCEePyLu",
+        "Wxs0MHX3GA",
+        "ZUoS5ulrjh",
+        "fC5rommrT4",
+        "jVkkfpmnAw",
+        "mifD4BYlX5",
+        "mu0YKLdbaY",
+        "o370NxpSpl",
+        "oR5aveC50W",
+        "sZOFIaoOCY",
+        "uqAdnlwjhy",
+        "zii7zVHZA5"
+      ]
     }
   }
 }
