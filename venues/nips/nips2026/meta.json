@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "snapshots": {
+    "nips2026.11282026.jsonl.zst": {
+      "papers": 8190,
+      "scored_papers": 8190,
+      "ratings": 25633,
+      "sha256": "40be655b73451b6241bee21f6be3b361e39764805f7f60df7ed7eb583f64b1d6",
+      "archive": "nips2026.11282026.jsonl.zst",
+      "started_at": "2026-11-28T10:47:30-08:00",
+      "completed_at": "2026-11-28T10:49:44.591974-08:00",
+      "timezone": "America/Los_Angeles",
+      "conf": "nips",
+      "year": 2026
+    }
+  }
+}

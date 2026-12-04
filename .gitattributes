@@ -57,3 +57,5 @@ venues/iclr/iclr2027/iclr2027.11152026.jsonl.zst filter=lfs diff=lfs merge=lfs -
 venues/iclr/iclr2027/iclr2027.11162026.jsonl.zst filter=lfs diff=lfs merge=lfs -text
 venues/iclr/iclr2027/iclr2027.11172026.jsonl.zst filter=lfs diff=lfs merge=lfs -text
 venues/iclr/iclr2027/iclr2027.11182026.jsonl.zst filter=lfs diff=lfs merge=lfs -text
+venues/nips/nips2026.jsonl.zst filter=lfs diff=lfs merge=lfs -text
+venues/nips/nips2026/nips2026.11282026.jsonl.zst filter=lfs diff=lfs merge=lfs -text
