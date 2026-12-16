@@ -1,49 +1,80 @@
 # Paper Copilot OpenReview Archive
 
-This repository is the OpenReview-derived dataset archive for
-[Paper Copilot](https://papercopilot.com/). It contains standard
-venue-year records, author/profile enrichment, PDF metadata, and a
-timestamped ICLR subset with code and derived temporal reviewer records.
+**[Download the OpenReview data on Hugging Face](https://huggingface.co/datasets/papercopilot/openreview).**
+GitHub hosts the analysis code, examples and issue tracker. Current files,
+historical versions and daily indexes are available on Hugging Face.
 
-Canonical repository:
-[github.com/papercopilot/openreview](https://github.com/papercopilot/openreview)
+Each change to a large file on GitHub stores a complete new Git LFS
+version. Downloads also use the project's bandwidth allowance.
+[GitHub explains how these limits work](https://docs.github.com/en/billing/concepts/product-billing/git-lfs).
 
-## Dataset
+Keeping new captures on Hugging Face lets you download one edition or one
+date without cloning the archive.
 
-The general archive is organized as JSON/JSONL data products:
+[Paper Copilot](https://papercopilot.com/) records publicly available
+conference submissions and reviews from OpenReview. Coverage varies by
+venue, year and track. Use the [processed paper lists](https://huggingface.co/datasets/papercopilot/paperlists)
+for records combined with official proceedings and other public sources.
 
-| Path | Contents |
+## Downloads
+
+- [Files by venue](https://huggingface.co/datasets/papercopilot/openreview/tree/main/venues)
+- [ICLR 2025](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/venues/iclr/iclr2025.jsonl.zst)
+- [Catalog of editions, earlier versions and SHA-256 checksums](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/catalog.json)
+
+With Python 3.10 or later, [download.py](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/tools/download.py)
+lists available files and verifies the data it saves. Run it from the root of this
+repository with a new output path. Compressed files are decompressed automatically.
+
+```sh
+python -m pip install zstandard
+python tools/download.py openreview
+python tools/download.py openreview venues/iclr/iclr2025.jsonl.zst --out iclr2025.jsonl
+python tools/download.py openreview venues/iclr/iclr2025.jsonl.zst --versions
+```
+
+For a historical file, add `--oid` followed by the 40-character version
+identifier from `--versions` and choose a new output filename. To reproduce
+a specific catalog, add `--revision` and its Hugging Face commit ID.
+The checksum covers the restored data. Contact addresses in the new
+exports are masked, so exports can differ from older copies.
+
+## ICLR 2027 daily snapshots
+
+The [shared archive selection](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/archives/iclr2027/pair.json)
+links the [source index](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/archives/iclr2027/meta.json)
+and [paper-list index](https://huggingface.co/datasets/papercopilot/paperlists/resolve/main/archives/iclr2027/meta.json).
+Dates follow Pacific time. The latest capture for a day can change.
+For a reproducible pair, keep the two index commits in the selection.
+
+[restore_daily.py](https://huggingface.co/datasets/papercopilot/openreview/resolve/main/tools/restore_daily.py)
+retrieves both files for one date and checks their SHA-256 digests.
+It requires Python 3.10 or later and the `zstd` command.
+
+```sh
+python tools/restore_daily.py --date 2026-12-14 --out iclr-2027-dec14
+```
+
+The new directory contains `iclr2027.jsonl` and `iclr2027.json`.
+Use `--full` to download a complete snapshot where a patch is available.
+
+## Reading the files
+
+| Folder | Contents |
 | --- | --- |
-| `venues/<venue>/<venue><year>.jsonl` | Normalized per-paper OpenReview records for a venue-year. |
-| `authors/<venue>/<venue><year>.jsonl` | Author profile and affiliation enrichment keyed by OpenReview forum ID. |
-| `pdf/<venue>/<venue><year>.jsonl` | PDF metadata keyed by OpenReview forum ID. |
+| `venues/` | Annual records, initial observations and dated snapshots where available |
+| `authors/` | Author metadata and affiliations by forum ID |
+| `pdf/` | PDF metadata by forum ID |
 
-Current inventory: 45 venue-year JSONL files, 40 author-enrichment JSONL
-files, and 9 PDF metadata JSONL files. Covered venues include ICLR,
-NeurIPS/NIPS, ICML, CoRL, COLM, EMNLP, AISTATS, 3DV, WWW, ALT, AI4X,
-and ACMMM.
+A `.jsonl.zst` file contains one JSON object per line after decompression.
+Match papers across dates by forum ID. Review order can change between
+observations. A missing score or an absent paper does not establish a
+decision. Use only complete observations for time series. The historical
+ICLR 2026 file dated November 9, 2025 is flagged as truncated. Only its
+complete records are available.
 
-Each `.jsonl` file stores one JSON object per line. Fields vary by venue
-and year because OpenReview forms evolve, but venue records commonly
-include:
-
-- Paper metadata: `id`, `title`, `track`, `status`, `abstract`,
-  `primary_area`, `site`, `bibtex`.
-- Authorship/profile metadata: `author`, `authorids`, `or_profile`,
-  `aff`, `aff_domain`, `position`, `homepage`, `dblp`, `google_scholar`,
-  `orcid`, `linkedin`.
-- Review signals: semicolon-separated per-reviewer fields such as
-  `rating`, `confidence`, `soundness`, `contribution`, `presentation`,
-  `correctness`, or `technical_novelty`.
-- Aggregates and activity: fields ending in `_avg`, plus word/reply
-  counts such as `wc_review`, `reply_reviewers`, and `reply_authors`.
-
-The processed paper-list release that combines this OpenReview archive
-with official conference pages and other sources lives at
-[github.com/papercopilot/paperlists](https://github.com/papercopilot/paperlists).
-Use this data for aggregate, reproducible research; do not attempt to
-de-anonymize reviewers or use parsed profile metadata for high-stakes
-individual decisions.
+Use these data for aggregate research. Respect reviewer anonymity and
+check fields against the conference's review form before comparing years.
 
 ## Timestamped ICLR Subset
 
@@ -54,24 +85,18 @@ the ICLR Daily Score Archive used in
 The paper is affiliated with the University of Southern California,
 University of Cambridge, Stanford University, and Paper Copilot.
 
-Raw snapshots are stored under:
+Find earlier ICLR observations in the
+[ICLR archive](https://huggingface.co/datasets/papercopilot/openreview/tree/main/venues/iclr).
+A name such as `iclr2025.11212024.jsonl.zst` records a November 21, 2024
+capture for ICLR 2025. Some legacy names include an hour after the date.
+The historical analysis scripts expect decompressed JSON arrays. To use a
+JSON Lines snapshot with them, convert one capture at a time, retaining
+its date in the output filename.
 
-| Path | Contents |
-| --- | --- |
-| `venues/iclr/iclr2024/*.jsonl` | ICLR 2024 daily or near-daily review snapshots. |
-| `venues/iclr/iclr2025/*.jsonl` | ICLR 2025 daily or near-daily review snapshots. |
-| `venues/iclr/iclr2026/*.jsonl` | ICLR 2026 continuing archive snapshots. |
-
-Snapshot filenames encode collection time:
-
-```text
-iclrYYYY.MMDDYYYY.jsonl
-iclrYYYY.MMDDYYYY.HH.jsonl
+```sh
+python tools/download.py openreview venues/iclr/iclr2025/iclr2025.11212024.jsonl.zst --out capture.jsonl
+python -c "import json,sys; json.dump([json.loads(s) for s in sys.stdin if s.strip()],sys.stdout)" < capture.jsonl > iclr2025.11212024.json
 ```
-
-Each snapshot line uses the same JSONL record format as the general
-dataset. Compare records by `id` across snapshots to reconstruct a
-paper's review timeline.
 
 Processing code for this subset lives under `code/iclr2026/`:
 
