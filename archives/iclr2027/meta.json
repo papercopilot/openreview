@@ -435,21 +435,21 @@
       "sha256": "0100198263ad48bc3ed921a80ac02ebfff1f9f3ea409f2bf700615a2304d592d"
     },
     "2026-12-15": {
-      "bytes": 39083007,
-      "captured_at": "2026-12-15T08:08:33.710813-08:00",
-      "packed_sha256": "a2b75ef66a8914faa81ebb1e863ffd8ffeb0605d3d21ccd6a6398b076d3df147",
+      "bytes": 39087468,
+      "captured_at": "2026-12-15T16:10:40.752804-08:00",
+      "packed_sha256": "e0f2fac9ffe1accdc3780d731ea60d1345db116e62ff18bcae7b6030ec5e9802",
       "papers": 42762,
       "patch": "archives/iclr2027/2026-12-15.patch.zst",
-      "patch_sha256": "bb1888cec4a1d95718621c1f0b293fd6516de7e4a70e8110827005f593ae278d",
+      "patch_sha256": "66417384e9743c38e894cd8e294a414d1463337cc75223b6fe18d103fda7036f",
       "path": "venues/iclr/iclr2027/iclr2027.12152026.jsonl.zst",
       "ratings": 126407,
-      "raw_sha256": "6059ce758c8d805c5ec12bcaaecd6d90bb014897807d064795a2a8503a61fed2",
-      "revision": "cfa90e944f0c357b9472f4f674df3d3cba44905a",
-      "sha256": "6059ce758c8d805c5ec12bcaaecd6d90bb014897807d064795a2a8503a61fed2"
+      "raw_sha256": "6bf06dd936862de2cbb33c51c9347906bda3157acefb45d3bc0426c03f9f53ce",
+      "revision": "69900f904186783835e4766b41c6698244730c4f",
+      "sha256": "6bf06dd936862de2cbb33c51c9347906bda3157acefb45d3bc0426c03f9f53ce"
     }
   },
   "initial": "2026-11-06",
   "reference": "2026-12-12",
-  "revision": "cfa90e944f0c357b9472f4f674df3d3cba44905a",
+  "revision": "69900f904186783835e4766b41c6698244730c4f",
   "version": 1
 }
